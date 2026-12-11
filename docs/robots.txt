@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paul1064.github.io/wasserhaerte-oesterreich/sitemap.xml
